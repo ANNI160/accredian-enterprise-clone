@@ -8,7 +8,7 @@ A modern, responsive clone of the [Accredian Enterprise](https://enterprise.accr
 
 ## 🚀 Live Demo
 
-[View Live on Vercel →](https://accredian-enterprise-clone-anni160.vercel.app/) <!-- Will be active after deployment -->
+[View Live on Vercel →](https://accredian-enterprise-clone-88ez9kb58-anni160s-projects.vercel.app/)
 
 ## 📋 Features
 
