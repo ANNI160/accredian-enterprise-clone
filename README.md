@@ -8,18 +8,18 @@ A modern, responsive clone of the [Accredian Enterprise](https://enterprise.accr
 
 ## 🚀 Live Demo
 
-[View Live on Vercel →](#) <!-- Replace with your Vercel URL -->
+[View Live on Vercel →](https://accredian-enterprise-clone-anni160.vercel.app/) <!-- Will be active after deployment -->
 
 ## 📋 Features
 
 ### Landing Page Sections
-- **Navigation Bar** — Sticky header with smooth scroll, active section highlighting, and mobile hamburger menu
+- **Navigation Bar** — Sticky header with smooth scroll, active section highlighting, mobile hamburger menu, and **Dark Mode Toggle**
 - **Hero Section** — Eye-catching headline with feature checkmarks and "Enquire Now" CTA
 - **Track Record** — Animated number counters (10K+, 200+, 5K+) triggered on scroll
-- **Partnerships** — Partner logo grid with hover effects
+- **Partnerships** — Pure CSS rendered logos for fast loading without external dependencies
 - **Accredian Edge** — Timeline layout with 7 feature nodes (alternating descriptions)
 - **Domain Expertise** — Grid of domain cards with SVG icons
-- **Course Segmentation** — Category cards with gradient illustrations
+- **Course Segmentation** — Category cards with generated stock images
 - **Strategic Skill Enhancement** — Blue gradient section for Tech/Non-Tech professionals
 - **How It Works** — 5-step process with vertical timeline
 - **FAQs** — Accordion with smooth expand/collapse animations
@@ -29,6 +29,7 @@ A modern, responsive clone of the [Accredian Enterprise](https://enterprise.accr
 ### Bonus Features ⭐
 - **Lead Capture Form** — Modal form with client-side validation, triggered by "Enquire Now"
 - **API Route** — `POST /api/leads` stores form submissions to a JSON file; `GET /api/leads` retrieves all leads
+- **Dark Mode Support** — Integrated with `next-themes` and Tailwind CSS v4
 
 ### Technical Highlights
 - ✅ Fully responsive (mobile + tablet + desktop)
